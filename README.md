@@ -114,6 +114,10 @@ git clone https://github.com/Daimx1214/resq.git
 cd resq
 python3 -m http.server 8000
 # open http://127.0.0.1:8000/
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
+
 ```
 
 Without Firebase reachable, the app runs in local on-device mode automatically, which is enough to try every screen.
